@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+tensorflow==2.12.0
+pillow
+numpy
+opencv-python
+scikit-learn
+streamlit
+python-multipart
+geopy
+requests
+python-dotenv
+nbformat
